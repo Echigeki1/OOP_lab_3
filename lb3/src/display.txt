@@ -1,0 +1,3 @@
+Standard Player < Magenta
+Standard Enemy X Red
+HighlightWalls Wall # Yellow

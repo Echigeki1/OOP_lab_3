@@ -1,0 +1,10 @@
+MoveUp w
+MoveDown s
+MoveLeft a
+MoveRight d
+SkipTurn Space
+UseAbility q
+SwitchDisplayMode m
+Save k
+Load l
+ExitToMenu e
